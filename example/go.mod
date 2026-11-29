@@ -3,7 +3,7 @@ module github.com/go-scikit/go-scikit.github.io/example
 go 1.27.3
 
 require (
-	github.com/go-ndarray/ndarray v0.46.0
+	github.com/go-ndarray/ndarray v0.47.0
 	github.com/go-statistics/stats v0.1.1
 )
 
@@ -12,10 +12,10 @@ require (
 	github.com/go-blas/blas v0.4.0 // indirect
 	github.com/go-embedded-c/c v0.2.1 // indirect
 	github.com/go-embedded-fortran/fortran v0.30.0 // indirect
-	github.com/go-embedded-julia/julia v0.25.0 // indirect
+	github.com/go-embedded-julia/julia v0.26.0 // indirect
 	github.com/go-embedded-r/r v0.22.0 // indirect
-	github.com/go-notebook/notebook v0.24.0 // indirect
-	github.com/go-numerics/optimize v0.6.0 // indirect
+	github.com/go-notebook/notebook v0.25.0 // indirect
+	github.com/go-numerics/optimize v0.14.0 // indirect
 	github.com/go-numerics/special v0.5.3 // indirect
 	github.com/go-opentype/opentype v0.16.1 // indirect
 	github.com/go-regexp/engine v0.4.2 // indirect
@@ -24,7 +24,7 @@ require (
 	github.com/go-ruby-parser/parser v0.14.0 // indirect
 	github.com/go-ruby-regexp/regexp v0.2.1 // indirect
 	github.com/go-ruby-reline/reline v0.1.0 // indirect
-	github.com/go-simd/floats v0.26.0 // indirect
+	github.com/go-simd/floats v0.42.0 // indirect
 	github.com/go-sparse/sparse v0.3.0 // indirect
 	github.com/go-tex/math v0.50.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
