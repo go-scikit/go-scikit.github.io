@@ -113,7 +113,7 @@ disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', '404']
   live   = true
   playground = "https://go-notebook.github.io/playground/"
   brand  = true
-  blurb  = "A notebook is a Markdown file whose <code>go</code>, <code>ruby</code>, <code>julia</code>, <code>r</code>, <code>c</code> and <code>fortran</code> blocks are cells. The kernel compiles it into a real Go program, orders the cells by what they use, and runs only what changed, keeping values across runs. Ruby cells run on go-embedded-ruby, with the go-scikit bindings."
+  blurb  = "A notebook is a Markdown file whose <code>go</code>, <code>ruby</code> and <code>julia</code> blocks are cells that share variables (<code>r</code> and <code>fortran</code> blocks run too, <code>c</code> blocks are checked). The kernel compiles it into a real Go program, orders the cells by what they use, and runs only what changed, keeping values across runs. Ruby cells run on go-embedded-ruby, with the go-scikit bindings."
 [[params.orgs]]
   name   = "go-bignum"
   layer  = 1
