@@ -15,8 +15,8 @@ github.com/go-ndarray/ndarray v0.47.0 h1:Vn71wPK+t3y2a6sY6fn+AMyyvlWevUIGvGpBUNz
 github.com/go-ndarray/ndarray v0.47.0/go.mod h1:UzXTCjZhxaqvoGdTb3tuXBmn3f+bWY3ISLcvbmOrqbM=
 github.com/go-notebook/notebook v0.25.0 h1:As96/c/8CJ0meBBOu8mzBQ95qOFPkBuhdfYFCT3e07g=
 github.com/go-notebook/notebook v0.25.0/go.mod h1:6GIHGvjqsnhr2zxMuTnEE16i5hHMwLSI52SQIpwt2VU=
-github.com/go-numerics/optimize v0.14.0 h1:yxjA8A4h/ykB79cHe8IxcVsKKiUICQXREsOxo5UvMkw=
-github.com/go-numerics/optimize v0.14.0/go.mod h1:1b4w9cvXIawVwC/0lxyKFDYjlsQWvGuM2KmOrp5GwvM=
+github.com/go-numerics/optimize v0.16.0 h1:xKR/ysRR9TSyetzLnmwDpd3+XbmGG5veavFp/JAEb70=
+github.com/go-numerics/optimize v0.16.0/go.mod h1:1b4w9cvXIawVwC/0lxyKFDYjlsQWvGuM2KmOrp5GwvM=
 github.com/go-numerics/special v0.5.3 h1:sTZ4hbZE7XsDmMM0AclR0dQFFe9+mIjstxECvaMEOsU=
 github.com/go-numerics/special v0.5.3/go.mod h1:A4gX/e2znfRvkjSDMmMaFomZVeD9rDMeMlAILQLtoIA=
 github.com/go-opentype/opentype v0.16.1 h1:Hu2RKinqbd/WVSpRz6VrdKUPZUwPTZ4F9yx2HjZ5oCI=

@@ -15,7 +15,7 @@ require (
 	github.com/go-embedded-julia/julia v0.26.0 // indirect
 	github.com/go-embedded-r/r v0.22.0 // indirect
 	github.com/go-notebook/notebook v0.25.0 // indirect
-	github.com/go-numerics/optimize v0.14.0 // indirect
+	github.com/go-numerics/optimize v0.16.0 // indirect
 	github.com/go-numerics/special v0.5.3 // indirect
 	github.com/go-opentype/opentype v0.16.1 // indirect
 	github.com/go-regexp/engine v0.4.2 // indirect

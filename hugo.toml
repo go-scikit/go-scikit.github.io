@@ -71,7 +71,7 @@ disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', '404']
   layer  = 1
   short  = "optimize, integrate, special"
   lib    = "optimize"
-  state  = "optimize v0.14.0, integrate v0.5.0, special v0.23.0"
+  state  = "optimize v0.16.0, integrate v0.5.1, special v0.23.0"
   live   = true
   brand  = true
   blurb  = "Numerical methods ported statement by statement from their reference algorithms: minimisation, roots, least squares and linear programming (<code>optimize</code>); QUADPACK quadrature and ODE solvers (<code>integrate</code>); gamma, beta, error, Bessel and zeta functions measured against mpmath (<code>special</code>)."
@@ -113,7 +113,7 @@ disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', '404']
   live   = true
   playground = "https://go-notebook.github.io/playground/"
   brand  = true
-  blurb  = "A notebook is a Markdown file whose <code>go</code> and <code>ruby</code> blocks are cells. The kernel compiles it into a real Go program, orders the cells of both languages by what they use, and runs only what changed, keeping values across runs. Ruby cells run on go-embedded-ruby, with the go-scikit bindings."
+  blurb  = "A notebook is a Markdown file whose <code>go</code>, <code>ruby</code>, <code>julia</code>, <code>r</code>, <code>c</code> and <code>fortran</code> blocks are cells. The kernel compiles it into a real Go program, orders the cells by what they use, and runs only what changed, keeping values across runs. Ruby cells run on go-embedded-ruby, with the go-scikit bindings."
 [[params.orgs]]
   name   = "go-bignum"
   layer  = 1
