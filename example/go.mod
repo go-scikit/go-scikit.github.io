@@ -9,12 +9,12 @@ require (
 
 require (
 	github.com/andybalholm/brotli v1.2.7 // indirect
-	github.com/go-blas/blas v0.4.0 // indirect
+	github.com/go-blas/blas v0.5.0 // indirect
 	github.com/go-embedded-c/c v0.2.1 // indirect
 	github.com/go-embedded-fortran/fortran v0.30.0 // indirect
-	github.com/go-embedded-julia/julia v0.26.0 // indirect
+	github.com/go-embedded-julia/julia v0.28.0 // indirect
 	github.com/go-embedded-r/r v0.22.0 // indirect
-	github.com/go-notebook/notebook v0.25.0 // indirect
+	github.com/go-notebook/notebook v0.27.0 // indirect
 	github.com/go-numerics/optimize v0.16.0 // indirect
 	github.com/go-numerics/special v0.5.3 // indirect
 	github.com/go-opentype/opentype v0.16.1 // indirect
